@@ -1,7 +1,7 @@
 # RetailAssist: AI Chatbot for Customer Queries
 
 > Quick answers first, a real agent when it matters.
-
+![image alt](https://github.com/Kamal-Tenneti-Analyst/Retail-assist/blob/7e58e3c980ab6ac2ea684918ab2cbc1f7eda58e4/Screenshot%202026-12-26%20095650.png)
 ## Summary
 RetailAssist is a basic NLP chatbot for a made-up online store. It answers common questions about orders, delivery, cancellations, returns, refunds, addresses and payments. Urgent or unclear messages are handed to a support agent.
 
